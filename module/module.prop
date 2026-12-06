@@ -1,0 +1,6 @@
+id=chargectl
+name=Charging Control Speed
+version=v1.1
+versionCode=20
+author=KacperPorts
+description=Charging speed control (Auto/18W/33W/MAX) with thermal guard, controlled by the rootless Charging Control app for ColorOS 17 port on Xiaomi 14T
